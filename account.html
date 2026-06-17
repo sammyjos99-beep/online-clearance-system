@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Student Profile - EduClear</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="profile.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="header-inner">
+
+            <div class="left">
+                <button class="menu-btn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+
+                <span class="logo">EduClear</span>
+            </div>
+
+            <div class="right">
+                <button class="logout-btn">
+                    <span>Logout</span>
+                    <span class="material-symbols-outlined">logout</span>
+                </button>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Layout -->
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            
+            <a href="../student%20dashboard/dashboard.html">
+                <span class="material-symbols-outlined">dashboard</span>
+                <span class="text">Dashboard</span>
+            </a>
+
+            <a href="../application%20form/application.html">
+                <span class="material-symbols-outlined">pending_actions</span>
+                <span class="text">Requests</span>
+            </a>
+
+            <a class="active" href="#">
+                <span class="material-symbols-outlined">person</span>
+                <span class="text">Account</span>
+            </a>
+
+            <a href="../payment%20history/history.html">
+                <span class="material-symbols-outlined">payments</span>
+                <span class="text">Fees</span>
+            </a>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Profile Card -->
+            <section class="profile-card">
+
+                <div class="profile-top">
+
+                    <div class="avatar-wrapper">
+
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgPksve1MmOId9W_Y1ynCCRlN9E9jEhxHdCTTcGHePB2WmjbNHfXabqQdSvgRzSR0a5TgOr7q1Lk63D--QINQuoH-XhH2Ml6K68MOKMLgB0TB-HT4uczI4ELvuQuWUZ0cs3KR3U0t7Ryae05Yy_S5zcsNGDj-UkyiVDmQHVoXCONzkAE3w2L5wyzF_BCXHMuzl10v5XwEvVRkwQbhKXqQn3BerFXmczIixEV-3YNWvQpiKOZVH11hlUiZm4I_Gg7nuuogoQnn67euo"
+                            alt="Profile" />
+
+                        <button class="camera-btn">
+                            <span class="material-symbols-outlined">photo_camera</span>
+                        </button>
+
+                    </div>
+
+                    <div class="profile-info">
+
+                        <h1>Samuel Akatakpo</h1>
+
+                        <div class="badges">
+
+                            <span class="badge approved">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                APPROVED
+                            </span>
+
+                            <span class="badge paid">
+                                <span class="material-symbols-outlined">payments</span>
+                                PAID
+                            </span>
+
+                        </div>
+
+                        <p class="matric">CSC/2024/019</p>
+
+                    </div>
+
+                    <button class="edit-btn">
+                        <span class="material-symbols-outlined">edit</span>
+                        Edit Profile
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Progress -->
+            <section class="progress-card">
+
+                <div class="progress-header">
+
+                    <h2>Clearance Progress</h2>
+
+                    <span class="progress-tag">100% Complete</span>
+
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p class="progress-text">
+                    All required documents have been verified and payments confirmed.
+                </p>
+
+            </section>
+
+            <!-- Info -->
+            <section class="info-card">
+
+                <h2>Personal & Academic Information</h2>
+
+                <div class="info-grid">
+
+                    <div class="info">
+                        <span>Department</span>
+                        <p>Computer Science</p>
+                    </div>
+
+                    <div class="info">
+                        <span>Level</span>
+                        <p>200 Level</p>
+                    </div>
+
+                    <div class="info">
+                        <span>Session</span>
+                        <p>2025/2026</p>
+                    </div>
+
+                    <div class="info">
+                        <span>Email</span>
+                        <p>samuel@email.com</p>
+                    </div>
+
+                    <div class="info">
+                        <span>Phone</span>
+                        <p>09000000000</p>
+                    </div>
+
+                    <div class="info">
+                        <span>Matric Number</span>
+                        <p>CSC/2024/019</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Actions -->
+            <section class="actions">
+
+                <button>
+                    <span class="material-symbols-outlined">upload_file</span>
+                    Upload Receipt
+                </button>
+
+                <button>
+                    <span class="material-symbols-outlined">lock_reset</span>
+                    Change Password
+                </button>
+
+                <button>
+                    <span class="material-symbols-outlined">print</span>
+                    Print Slip
+                </button>
+
+                <button class="primary">
+                    <span class="material-symbols-outlined">verified</span>
+                    Generate Clearance
+                </button>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-left">
+            <h3>EduClear</h3>
+            <p>© 2024 University Clearance System. All rights reserved.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Support</a>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

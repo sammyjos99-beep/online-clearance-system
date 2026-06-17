@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>EduClear Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+
+    
+    <!-- Header -->
+    <header class="header">
+
+        <div class="header-inner">
+
+            <div class="left">
+                <button class="menu-btn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+
+                <h1 class="logo">EduClear</h1>
+            </div>
+
+            <div class="right">
+                <button class="logout-btn">
+                    <span>Logout</span>
+                    <span class="material-symbols-outlined">logout</span>
+                </button>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Layout -->
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <a class="active" href="#">
+                <span class="material-symbols-outlined">dashboard</span>
+                <span class="text">Dashboard</span>
+            </a>
+
+            <a href="../application%20form/application.html">
+                <span class="material-symbols-outlined">pending_actions</span>
+                <span class="text">Requests</span>
+            </a>
+
+            <a href="../student%20profile/account.html">
+                <span class="material-symbols-outlined">person</span>
+                <span class="text">Account</span>
+            </a>
+
+            <a href="../payment%20history/history.html">
+                <span class="material-symbols-outlined">payments</span>
+                <span class="text">Fees</span>
+            </a>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Cards -->
+            <section class="cards">
+
+                <div class="card">
+                    <p>Total Fee</p>
+                    <h2>CFA250,000</h2>
+                    <span class="material-symbols-outlined">account_balance_wallet</span>
+                </div>
+
+                <div class="card">
+                    <p>Amount Paid</p>
+                    <h2>CFA250,000</h2>
+                    <span class="material-symbols-outlined">check_circle</span>
+                </div>
+
+                <div class="card">
+                    <p>Status</p>
+                    <h2 class="cleared">Cleared</h2>
+                    <span class="material-symbols-outlined">verified</span>
+                </div>
+
+                <div class="card">
+                    <p>Outstanding Fee</p>
+                    <h2>CFA0.00</h2>
+                    <span class="material-symbols-outlined">payments</span>
+                </div>
+
+            </section>
+
+            <!-- Department Status -->
+            <section class="section">
+
+                <h2>Departmental Clearance Status</h2>
+
+                <div class="dept-grid">
+
+                    <div class="dept">
+                        <span class="material-symbols-outlined">account_balance</span>
+                        <span>Bursar/Fee</span>
+                        <span class="status cleared">Cleared</span>
+                    </div>
+
+                    <div class="dept">
+                        <span class="material-symbols-outlined">hotel</span>
+                        <span>Hostel</span>
+                        <span class="status cleared">Cleared</span>
+                    </div>
+
+                    <div class="dept">
+                        <span class="material-symbols-outlined">school</span>
+                        <span>Faculty Fee</span>
+                        <span class="status pending">Pending</span>
+                    </div>
+
+                    <div class="dept">
+                        <span class="material-symbols-outlined">translate</span>
+                        <span>French Fee</span>
+                        <span class="status cleared">Cleared</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Progress -->
+            <section class="progress-section">
+
+                <p>
+                    Your overall clearance progress is currently at <b>75%</b>.
+                    Please complete remaining requirements.
+                </p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-left">
+            <h3>EduClear</h3>
+            <p>© 2024 University Clearance System. All rights reserved.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Support</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>
